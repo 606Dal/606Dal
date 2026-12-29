@@ -111,6 +111,6 @@ I build backend applications with Java and Spring Boot while expanding my skills
 
 ## 📫 Contact
 
-[![Blog](https://img.shields.io/badge/Tech_Blog-6B4EFF?style=flat-square&logo=blogger&logoColor=white)](블로그주소)
+[![Blog](https://img.shields.io/badge/Tech_Blog-6B4EFF?style=flat-square&logo=blogger&logoColor=white)](https://blog.naver.com/mi_syel)
 <br>
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:이메일주소)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rhksdmawnr64@gmail.com)
